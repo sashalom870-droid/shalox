@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shalox | Mobile Apps, Websites & AI Solutions</title>
+
+    <meta name="description" content="Shalox builds professional Mobile Apps, Websites and AI Solutions.">
+    <meta name="keywords" content="Shalox, Mobile App, Website, AI, Flutter, Web Development">
+    <meta name="author" content="Shalom">
+
+    <link rel="icon" href="logo.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="progress-bar"></div>
+    <!-- Loader -->
+<!-- Scroll Progress -->
+<div id="progress-bar"></div>
+<!-- Loader -->
+<div id="loader">
+    <div class="loader"></div>
+</div>
+
+<!-- Theme -->
+<div class="theme-toggle">
+    <button onclick="toggleTheme()">🌙 Dark Mode</button>
+</div>
+
+<!-- Navbar -->
+<nav id="home">
+
+    <div class="logo">
+        <img src="logo.jpeg" alt="Shalox Logo">
+        <h2>Shalox</h2>
+    </div>
+
+    <ul>
+    <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+
+    <!-- 👇 Inga add pannanum -->
+    <li><a href="#faq">FAQ</a></li>
+
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#technology">Technology</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+</div>
+    
+</ul>
+</nav>
+
+<!-- Search -->
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search: home, services, portfolio, contact">
+    <button onclick="searchSection()">🔍 Search</button>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="home">
+
+    <video autoplay muted loop playsinline class="hero-video">
+    <source src="videos/hero.mp4" type="video/mp4">
+</video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <h1>
+    We Build
+    <br>
+    <span id="typing"></span>
+</h1>
+
+        <p>We build modern Mobile Apps, Websites and AI Solutions.</p>
+
+        <div class="buttons">
+            <a href="#services" class="hero-btn">🚀 Get Started</a>
+            <a href="#portfolio" class="hero-btn secondary">📂 View Portfolio</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📱 Mobile App Development</h3>
+            <p>Android & iOS apps.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Website Development</h3>
+            <p>Responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 AI Solutions</h3>
+            <p>Chatbots & automation.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="about" id="about">
+
+    <h2>About Shalox</h2>
+
+    <p class="section-subtitle">
+        Explore Everything with Peace and Simplicity.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🚀 Our Mission</h3>
+            <p>
+                We create innovative Mobile Apps,
+                Professional Websites and AI Solutions
+                that help businesses grow faster.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Our Vision</h3>
+            <p>
+                To become one of the leading technology
+                companies delivering modern digital solutions
+                across the world.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Why Shalox?</h3>
+            <p>
+                Modern Design,
+                Fast Performance,
+                Secure Development,
+                Latest Technologies.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- Statistics -->
+<section class="stats">
+
+    <div class="stat-box">
+        <h2><span class="counter" data-target="100">0</span>+</h2>
+        <p>Projects Completed</p>
+    </div>
+
+    <div class="stat-box">
+        <h2><span class="counter" data-target="50">0</span>+</h2>
+        <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+        <h2><span class="counter" data-target="5">0</span>+</h2>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="stat-box">
+        <h2><span class="counter" data-target="24">0</span>/7</h2>
+        <p>Support</p>
+    </div>
+
+</section>
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+
+    <div class="stat-box">
+        <h2>100+</h2>
+        <p>Projects</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>20+</h2>
+        <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>5+</h2>
+        <p>AI Solutions</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Support</p>
+    </div>
+
+</section>
+
+<!-- Portfolio -->
+<section class="portfolio" id="portfolio">
+
+    <h2>Our Portfolio</h2>
+
+    <p class="section-subtitle">
+        Explore our latest projects.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="images/app1.jpg"
+     class="portfolio-img"
+     onclick="openImage(this.src)"
+     alt="Mobile App">
+
+            <h3>📱 Mobile App</h3>
+
+            <p>
+                Android & iOS application built with Flutter.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="images/website1.jpg"
+     class="portfolio-img"
+     onclick="openImage(this.src)"
+     alt="Website">
+
+            <h3>🌐 Website</h3>
+
+            <p>
+                Responsive business website with modern UI.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="images/ai1.jpg"
+     class="portfolio-img"
+     onclick="openImage(this.src)"
+     alt="AI Project">
+
+            <h3>🤖 AI Project</h3>
+
+            <p>
+                AI chatbot and automation solution.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<!-- Statistics -->
+<section class="stats">
+
+    <div class="stat-box">
+        <h2>100+</h2>
+        <p>Projects Completed</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>50+</h2>
+        <p>Happy Clients</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>5+</h2>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Support</p>
+    </div>
+
+</section>
+<!-- Testimonials -->
+<section class="testimonials" id="testimonials">
+
+    <h2>What Our Clients Say</h2>
+
+    <p class="section-subtitle">
+        Trusted by businesses and startups.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Shalox created an amazing website for our company.
+                Highly recommended!"
+            </p>
+            <h4>- Arun Kumar</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Professional team with excellent support and fast delivery."
+            </p>
+            <h4>- Priya</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Our mobile app was delivered on time with a beautiful UI."
+            </p>
+            <h4>- David</h4>
+        </div>
+
+    </div>
+
+</section>
+<!-- Tech Stack -->
+<section class="tech-stack" id="technology">
+
+    <h2>Technologies We Use</h2>
+
+    <div class="tech-grid">
+
+        <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg">
+            <h3>Flutter</h3>
+        </div>
+
+        <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg">
+            <h3>Dart</h3>
+        </div>
+
+        <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg">
+            <h3>Firebase</h3>
+        </div>
+
+        <div class="tech-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+            <h3>GitHub</h3>
+        </div>
+
+        <div class="tech-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+            <h3>Artificial Intelligence</h3>
+        </div>
+
+    </div>
+
+</section>
+<!-- Skills -->
+<section class="skills" id="skills">
+
+    <h2>Our Expertise</h2>
+
+    <div class="skill">
+
+        <span>Flutter Development</span>
+        <div class="progress">
+            <div class="progress-bar" style="width:95%">95%</div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <span>Website Development</span>
+        <div class="progress">
+            <div class="progress-bar" style="width:98%">98%</div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <span>Artificial Intelligence</span>
+        <div class="progress">
+            <div class="progress-bar" style="width:90%">90%</div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <span>UI / UX Design</span>
+        <div class="progress">
+            <div class="progress-bar" style="width:92%">92%</div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Team -->
+<section class="team" id="team">
+
+    <h2>Meet Our Team</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Shalom</h3>
+            <p>Founder</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX</h3>
+            <p>Designer</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Engineer</h3>
+            <p>Developer</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- Testimonials -->
+<section class="testimonials" id="testimonials">
+
+    <h2>What Our Clients Say</h2>
+
+    <p class="section-subtitle">
+        Trusted by businesses and startups.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Shalox created an amazing website for our company.
+                Professional work and fast delivery."
+            </p>
+            <h4>- John David</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Excellent mobile app development.
+                Highly recommended!"
+            </p>
+            <h4>- Sarah</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "The AI chatbot works perfectly.
+                Great support from the team."
+            </p>
+            <h4>- Michael</h4>
+        </div>
+
+    </div>
+
+</section>
+<!-- FAQ -->
+<section class="faq" id="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>❓ What services do you provide?</h3>
+            <p>We provide Mobile App Development, Website Development and AI Solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>❓ How long does a project take?</h3>
+            <p>Most projects are completed within 2–8 weeks depending on requirements.</p>
+        </div>
+
+        <div class="card">
+            <h3>❓ Do you provide support after delivery?</h3>
+            <p>Yes. We provide maintenance and technical support after project completion.</p>
+        </div>
+
+        <div class="card">
+            <h3>❓ How can I contact Shalox?</h3>
+            <p>You can use the Contact form or email us anytime.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+TESTIMONIALS
+=========================== -->
+<section class="testimonials" id="testimonials">
+
+    <h2>What Our Clients Say</h2>
+
+    <p class="section-subtitle">
+        Trusted by businesses around the world.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>
+                "Shalox developed our business website with a modern and professional design. Highly recommended!"
+            </p>
+
+            <h3>— David</h3>
+            <span>Business Owner</span>
+        </div>
+
+        <div class="card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>
+                "Our Flutter mobile app was delivered on time with excellent quality."
+            </p>
+
+            <h3>— Sarah</h3>
+            <span>Startup Founder</span>
+        </div>
+
+        <div class="card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p>
+                "The AI chatbot built by Shalox improved our customer support significantly."
+            </p>
+
+            <h3>— Michael</h3>
+            <span>CEO</span>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+FAQ
+=========================== -->
+<section class="faq" id="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            📱 Do you build Mobile Apps?
+        </button>
+
+        <div class="faq-answer">
+            <p>Yes. We develop Android and iOS applications using Flutter.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            🌐 Do you build Websites?
+        </button>
+
+        <div class="faq-answer">
+            <p>Yes. We create modern, responsive and fast websites.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <button class="faq-question">
+            🤖 Do you provide AI Solutions?
+        </button>
+
+        <div class="faq-answer">
+            <p>Yes. We build AI chatbots, automation systems and smart business tools.</p>
+        </div>
+    </div>
+
+</section>
+<!-- ===========================
+PRICING
+=========================== -->
+
+<section class="pricing" id="pricing">
+
+    <h2>Pricing Plans</h2>
+
+    <p class="section-subtitle">
+        Choose the perfect plan for your business.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>🚀 Basic</h3>
+
+            <h1>₹499</h1>
+
+            <p>✔ Responsive Website</p>
+            <p>✔ Contact Form</p>
+            <p>✔ Mobile Friendly</p>
+            <p>✔ Free Hosting Support</p>
+
+            <a href="#contact" class="hero-btn">
+                Get Started
+            </a>
+
+        </div>
+
+        <div class="card popular">
+
+            <span class="badge">Most Popular</span>
+
+            <h3>💎 Professional</h3>
+
+            <h1>₹999</h1>
+
+            <p>✔ Website + Mobile App</p>
+            <p>✔ Admin Panel</p>
+            <p>✔ AI Chatbot</p>
+            <p>✔ Database</p>
+            <p>✔ SEO Optimization</p>
+
+            <a href="#contact" class="hero-btn">
+                Get Started
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h3>🏢 Enterprise</h3>
+
+            <h1>Custom</h1>
+
+            <p>✔ Everything Included</p>
+            <p>✔ AI Automation</p>
+            <p>✔ Premium Support</p>
+            <p>✔ Cloud Deployment</p>
+            <p>✔ Lifetime Updates</p>
+
+            <a href="#contact" class="hero-btn">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+TECHNOLOGIES
+=========================== -->
+
+<section class="technologies" id="technologies">
+
+    <h2>Technologies We Use</h2>
+
+    <p class="section-subtitle">
+        We build modern digital solutions using the latest technologies.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h1>📱</h1>
+            <h3>Flutter</h3>
+        </div>
+
+        <div class="card">
+            <h1>🌐</h1>
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="card">
+            <h1>🎨</h1>
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="card">
+            <h1>⚡</h1>
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="card">
+            <h1>🔥</h1>
+            <h3>Firebase</h3>
+        </div>
+
+        <div class="card">
+            <h1>🐍</h1>
+            <h3>Python</h3>
+        </div>
+
+        <div class="card">
+            <h1>🤖</h1>
+            <h3>Artificial Intelligence</h3>
+        </div>
+
+        <div class="card">
+            <h1>☁️</h1>
+            <h3>Cloud</h3>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+OUR PROCESS
+=========================== -->
+
+<section class="process" id="process">
+
+    <h2>Our Development Process</h2>
+
+    <p class="section-subtitle">
+        From idea to launch, we make everything simple.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h1>💡</h1>
+            <h3>1. Discussion</h3>
+            <p>We understand your business needs and goals.</p>
+        </div>
+
+        <div class="card">
+            <h1>📝</h1>
+            <h3>2. Planning</h3>
+            <p>We prepare the best strategy and project plan.</p>
+        </div>
+
+        <div class="card">
+            <h1>🎨</h1>
+            <h3>3. Design</h3>
+            <p>Modern UI/UX design for the best experience.</p>
+        </div>
+
+        <div class="card">
+            <h1>💻</h1>
+            <h3>4. Development</h3>
+            <p>We build fast, secure and scalable solutions.</p>
+        </div>
+
+        <div class="card">
+            <h1>🧪</h1>
+            <h3>5. Testing</h3>
+            <p>Every feature is tested before delivery.</p>
+        </div>
+
+        <div class="card">
+            <h1>🚀</h1>
+            <h3>6. Launch</h3>
+            <p>Your project goes live with ongoing support.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+WHY CHOOSE US
+=========================== -->
+
+<section class="why-us" id="why-us">
+
+    <h2>Why Choose Shalox?</h2>
+
+    <p class="section-subtitle">
+        We deliver quality, speed, and innovation for every project.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h1>⚡</h1>
+            <h3>Fast Delivery</h3>
+            <p>Projects delivered on time without compromising quality.</p>
+        </div>
+
+        <div class="card">
+            <h1>🎨</h1>
+            <h3>Modern Design</h3>
+            <p>Beautiful, responsive and user-friendly interfaces.</p>
+        </div>
+
+        <div class="card">
+            <h1>🔒</h1>
+            <h3>Secure Solutions</h3>
+            <p>Built with security and performance in mind.</p>
+        </div>
+
+        <div class="card">
+            <h1>🤖</h1>
+            <h3>AI Powered</h3>
+            <p>Smart AI features to improve business productivity.</p>
+        </div>
+
+        <div class="card">
+            <h1>📞</h1>
+            <h3>24/7 Support</h3>
+            <p>We're always ready to help whenever you need us.</p>
+        </div>
+
+        <div class="card">
+            <h1>💰</h1>
+            <h3>Affordable Pricing</h3>
+            <p>Professional solutions at budget-friendly prices.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+TRUSTED BY
+=========================== -->
+
+<section class="clients" id="clients">
+
+    <h2>Trusted Technologies</h2>
+
+    <p class="section-subtitle">
+        We work with modern technologies and platforms.
+    </p>
+
+    <div class="client-grid">
+
+        <div class="client-box">Google</div>
+        <div class="client-box">Microsoft</div>
+        <div class="client-box">Flutter</div>
+        <div class="client-box">Firebase</div>
+        <div class="client-box">Python</div>
+        <div class="client-box">OpenAI</div>
+
+    </div>
+
+</section>
+<!-- ===========================
+TESTIMONIALS
+=========================== -->
+
+<section class="testimonials" id="testimonials">
+
+    <h2>What Our Clients Say</h2>
+
+    <p class="section-subtitle">
+        Trusted by businesses and startups.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Shalox built our website perfectly. Fast delivery and excellent support."
+            </p>
+            <h4>- Arun Kumar</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Amazing mobile app development. Highly recommended."
+            </p>
+            <h4>- Priya S</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Professional AI solutions with great communication."
+            </p>
+            <h4>- David Raj</h4>
+        </div>
+
+    </div>
+
+</section>
+<!-- Testimonials -->
+<section class="testimonials" id="testimonials">
+
+    <h2>What Our Clients Say</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Shalox built our business website professionally.
+                Highly recommended!"
+            </p>
+            <h4>- Arun Kumar</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Excellent mobile app development with modern UI."
+            </p>
+            <h4>- Priya S</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>
+                "Best AI chatbot solution. Very fast support."
+            </p>
+            <h4>- David Raj</h4>
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================
+FAQ
+=========================== -->
+
+<section class="faq" id="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-container">
+
+        <details>
+            <summary>What services does Shalox provide?</summary>
+            <p>We build Mobile Apps, Websites, AI Chatbots and Custom Software.</p>
+        </details>
+
+        <details>
+            <summary>How long does a website take?</summary>
+            <p>Usually 3–10 days depending on project requirements.</p>
+        </details>
+
+        <details>
+            <summary>Do you build Android & iPhone apps?</summary>
+            <p>Yes. We develop cross-platform apps using Flutter.</p>
+        </details>
+
+        <details>
+            <summary>Do you provide maintenance?</summary>
+            <p>Yes. We provide updates and technical support after delivery.</p>
+        </details>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+    <h2>Contact Shalox</h2>
+
+    <form id="contactForm">
+
+        <input type="text" name="from_name" placeholder="Your Name" required>
+
+        <input type="email" name="from_email" placeholder="Your Email" required>
+
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+        <button type="submit">📩 Send Message</button>
+
+    </form>
+
+</section>
+<!-- ===========================
+LOCATION
+=========================== -->
+
+<section class="location" id="location">
+
+    <h2>📍 Our Location</h2>
+
+    <p class="section-subtitle">
+        Visit Shalox or contact us online.
+    </p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Chennai,Tamil%20Nadu&output=embed"
+        width="100%"
+        height="400"
+        style="border:0;border-radius:20px;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+
+</section>
+
+
+
+<!-- Footer -->
+<footer>
+
+    <h3>Follow Us</h3>
+
+<div class="social-links">
+    <a href="#">📘 Facebook</a>
+    <a href="#">📷 Instagram</a>
+    <a href="#">💼 LinkedIn</a>
+    <a href="#">▶ YouTube</a>
+    <a href="#">🐦 X</a>
+</div>
+
+</footer>
+
+<!-- Chatbot -->
+<div class="chatbot">
+
+    <button class="chat-btn" onclick="toggleChat()">💬</button>
+
+    <div class="chat-box" id="chatBox">
+
+        <div class="chat-header">🤖 Shalox AI</div>
+
+        <div class="chat-body" id="chatBody">
+            <p>👋 Welcome!</p>
+        </div>
+
+        <div class="chat-footer">
+            <input type="text" id="userInput" placeholder="Ask anything...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- EMAILJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init({
+    publicKey: "bjOf3hQvZRcYYHLK"
+});
+</script>
+
+<script src="script.js"></script>
+<!-- Chatbot -->
+<div class="chatbot">
+
+    ...
+    
+</div>
+
+<!-- WhatsApp Button -->
+<a href="https://wa.me/918015528778?text=Hello%20Shalox,%20I%20need%20a%20website."
+   class="whatsapp"
+   target="_blank">
+    💬
+</a>
+
+<!-- EMAILJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init({
+    publicKey: "bjOf3hQvZRcYYHLK"
+});
+</script>
+
+<script src="script.js"></script>
+<!-- Image Popup -->
+
+<div id="lightbox">
+
+    <span onclick="closeImage()">&times;</span>
+
+    <img id="lightbox-img">
+
+</div>
+<!-- WhatsApp Button -->
+
+<a href="https://wa.me/918015528778"
+   class="whatsapp"
+   target="_blank">
+
+    💬
+
+</a>
+<!-- Floating Social -->
+<div class="social-floating">
+
+    <a href="https://facebook.com" target="_blank">📘</a>
+
+    <a href="https://instagram.com" target="_blank">📷</a>
+
+    <a href="https://linkedin.com" target="_blank">💼</a>
+
+    <a href="https://youtube.com" target="_blank">▶️</a>
+
+    <a href="https://x.com" target="_blank">🐦</a>
+
+</div>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>Shalox</h2>
+            <p>
+                Building Modern Websites, Mobile Apps and AI Solutions
+                for businesses worldwide.
+            </p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Services</h3>
+
+            <p>📱 Mobile Apps</p>
+            <p>🌐 Websites</p>
+            <p>🤖 AI Solutions</p>
+            <p>☁ Cloud Hosting</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact</h3>
+
+            <p>📧 your@email.com</p>
+            <p>📞 +91 XXXXX XXXXX</p>
+            <p>📍 Tamil Nadu, India</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 Shalox. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
+
